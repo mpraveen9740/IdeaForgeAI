@@ -4,9 +4,9 @@ import ButtonLink from './ButtonLink'
 import Brand from './Brand'
 
 const navigation = [
+  { label: 'How it works', href: '#how-it-works' },
   { label: 'Domains', href: '#domains' },
   { label: 'Features', href: '#features' },
-  { label: 'Why IdeaForge', href: '#why-ideaforge' },
 ]
 
 function SiteHeader() {
@@ -31,6 +31,13 @@ function SiteHeader() {
           ))}
         </nav>
         <div className="header-actions">
+          <a
+            className="header-login-link"
+            href="/login"
+            onClick={() => setMenuOpen(false)}
+          >
+            Log in
+          </a>
           <ButtonLink
             href="/signup"
             onClick={() => setMenuOpen(false)}

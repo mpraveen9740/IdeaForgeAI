@@ -85,7 +85,7 @@ button {
 
 .header-inner {
   display: flex;
-  min-height: 78px;
+  min-height: 74px;
   align-items: center;
   justify-content: space-between;
 }
@@ -123,9 +123,9 @@ button {
 .header-nav {
   display: flex;
   align-items: center;
-  gap: 36px;
+  gap: 30px;
   color: #68667a;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 550;
 }
 
@@ -142,13 +142,18 @@ button {
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 22px;
 }
 
-.text-link {
+.header-login-link {
   color: #555268;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 600;
+  transition: color 160ms ease;
+}
+
+.header-login-link:hover {
+  color: var(--purple);
 }
 
 .button {
@@ -219,10 +224,10 @@ button {
 
 .hero {
   position: relative;
-  padding: 76px 0 84px;
+  padding: 84px 0 78px;
   background:
-    radial-gradient(ellipse at 75% 32%, rgb(226 218 255 / 53%), transparent 34%),
-    radial-gradient(ellipse at 5% 90%, rgb(247 241 255 / 85%), transparent 40%),
+    radial-gradient(ellipse at 78% 32%, rgb(224 216 255 / 58%), transparent 35%),
+    radial-gradient(ellipse at 5% 90%, rgb(247 241 255 / 72%), transparent 42%),
     #fff;
 }
 
@@ -242,12 +247,12 @@ button {
   position: relative;
   display: grid;
   align-items: center;
-  gap: 62px;
+  gap: 54px;
   grid-template-columns: 0.94fr 1.06fr;
 }
 
 .hero-copy {
-  max-width: 530px;
+  max-width: 560px;
   animation: rise-in 650ms both;
 }
 
@@ -256,9 +261,9 @@ button {
   align-items: center;
   gap: 8px;
   color: var(--purple);
-  font-size: 16px;
+  font-size: 12px;
   font-weight: 750;
-  letter-spacing: 1.25px;
+  letter-spacing: 1.1px;
   text-transform: uppercase;
 }
 
@@ -271,12 +276,12 @@ button {
 }
 
 .hero h1 {
-  margin: 22px 0 20px;
+  margin: 20px 0 18px;
   color: #24213a;
-  font-size: clamp(46px, 5.1vw, 68px);
+  font-size: clamp(48px, 5vw, 66px);
   font-weight: 720;
-  letter-spacing: -4px;
-  line-height: 1.04;
+  letter-spacing: -3.4px;
+  line-height: 1.06;
 }
 
 .gradient-text {
@@ -289,8 +294,8 @@ button {
 .hero-description {
   max-width: 490px;
   color: #716f83;
-  font-size: 16px;
-  line-height: 1.8;
+  font-size: 17px;
+  line-height: 1.75;
 }
 
 .hero-actions {
@@ -304,9 +309,9 @@ button {
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-top: 22px;
+  margin-top: 20px;
   color: #89869a;
-  font-size: 16px;
+  font-size: 14px;
 }
 
 .hero-note svg {
@@ -317,7 +322,7 @@ button {
 
 .hero-visual {
   position: relative;
-  min-height: 430px;
+  min-height: 450px;
   animation: rise-in 750ms 100ms both;
 }
 
@@ -350,18 +355,18 @@ button {
 .workspace-card {
   position: absolute;
   z-index: 2;
-  top: 54px;
-  left: 10%;
-  width: min(100% - 42px, 415px);
-  padding: 22px;
+  top: 64px;
+  left: 8%;
+  width: min(100% - 42px, 440px);
+  padding: 24px;
   border: 1px solid rgb(233 229 246 / 92%);
-  border-radius: 20px;
+  border-radius: 22px;
   background: rgb(255 255 255 / 95%);
   box-shadow:
-    0 30px 70px rgb(64 45 131 / 13%),
+    0 30px 70px rgb(64 45 131 / 12%),
     0 4px 12px rgb(54 37 109 / 4%);
-  transform: rotate(-2deg);
-  animation: float 7s ease-in-out infinite;
+  transform: rotate(-1deg);
+  animation: float 8s ease-in-out infinite;
 }
 
 .workspace-top {
@@ -377,7 +382,7 @@ button {
   align-items: center;
   gap: 9px;
   color: #3a374d;
-  font-size: 16px;
+  font-size: 13px;
   font-weight: 700;
 }
 
@@ -408,92 +413,124 @@ button {
   background: #d7d3e2;
 }
 
+.workspace-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border: 1px solid #e8e3f7;
+  border-radius: 999px;
+  color: #716b86;
+  background: #fbfaff;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.workspace-status span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #8c79e8;
+}
+
 .workspace-intro {
-  margin: 18px 0 15px;
+  margin: 22px 0 17px;
 }
 
 .workspace-label {
   color: #8c879e;
-  font-size: 16px;
+  font-size: 10px;
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: 0.9px;
   text-transform: uppercase;
 }
 
 .workspace-intro h2 {
-  margin: 7px 0 0;
+  margin: 8px 0 9px;
   color: #302d43;
-  font-size: 19px;
+  font-size: 23px;
   font-weight: 680;
-  letter-spacing: -0.7px;
+  letter-spacing: -0.9px;
+  line-height: 1.2;
 }
 
-.profile-fields {
-  display: grid;
-  gap: 10px;
-  grid-template-columns: 1fr 1fr;
+.workspace-description {
+  max-width: 360px;
+  margin: 0;
+  color: #77738a;
+  font-size: 13px;
+  line-height: 1.65;
 }
 
-.profile-field {
-  min-height: 67px;
-  padding: 11px 12px;
-  border: 1px solid #efedf4;
-  border-radius: 11px;
-  background: #fdfcff;
-}
-
-.field-title {
+.workspace-tags {
   display: flex;
-  align-items: center;
-  gap: 6px;
-  color: #888499;
-  font-size: 16px;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.workspace-tags span {
+  padding: 6px 9px;
+  border: 1px solid #eeebf7;
+  border-radius: 999px;
+  color: #625a83;
+  background: #faf9ff;
+  font-size: 11px;
   font-weight: 600;
 }
 
-.field-title svg {
-  width: 12px;
-  height: 12px;
-  color: #8e78ea;
-}
-
-.field-content {
+.workspace-fit {
   display: flex;
-  flex-wrap: wrap;
-  gap: 5px;
-  margin-top: 9px;
+  align-items: center;
+  gap: 11px;
+  margin-top: 18px;
+  padding: 13px;
+  border: 1px solid #eeebf5;
+  border-radius: 13px;
+  background: #fdfcff;
 }
 
-.field-chip {
-  padding: 4px 7px;
-  border-radius: 6px;
-  color: #6452b6;
-  background: #f0edff;
-  font-size: 16px;
-  font-weight: 650;
-}
-
-.field-placeholder {
-  width: 72%;
-  height: 7px;
-  margin-top: 9px;
+.workspace-fit-icon {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  place-items: center;
   border-radius: 10px;
-  background: #eeeaf6;
+  color: #6751c9;
+  background: #f0edff;
 }
 
-.field-placeholder.short {
-  width: 43%;
-  margin-top: 5px;
+.workspace-fit-icon svg {
+  width: 15px;
+  height: 15px;
+}
+
+.workspace-fit > span:last-child {
+  display: grid;
+  gap: 3px;
+}
+
+.workspace-fit strong {
+  color: #47415e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.workspace-fit small {
+  color: #8d889d;
+  font-size: 11px;
+  line-height: 1.45;
 }
 
 .workspace-bottom {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
   margin-top: 14px;
-  padding: 12px;
-  border-radius: 11px;
-  background: linear-gradient(105deg, #f8f6ff, #f4f0ff);
+  padding: 12px 4px 0;
+  border-top: 1px solid #f0eef5;
+  border-radius: 0;
 }
 
 .workspace-bottom-copy {
@@ -504,12 +541,12 @@ button {
 
 .workspace-bottom-copy strong {
   color: #47415e;
-  font-size: 16px;
+  font-size: 12px;
 }
 
 .workspace-bottom-copy span {
   color: #8d889d;
-  font-size: 16px;
+  font-size: 11px;
 }
 
 .workspace-action {
@@ -549,12 +586,12 @@ button {
 
 .floating-note span {
   color: #58546b;
-  font-size: 16px;
+  font-size: 13px;
   font-weight: 650;
 }
 
 .floating-note.note-top {
-  top: 29px;
+  top: 18px;
   right: 1%;
 }
 
@@ -1068,26 +1105,40 @@ button {
   }
 
   .header-inner {
-    min-height: 68px;
+    min-height: 70px;
   }
 
   .brand {
-    font-size: 17px;
+    flex-shrink: 0;
+    gap: 7px;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
   }
 
   .header-actions {
     gap: 10px;
   }
 
+  .header-login-link {
+    display: none;
+  }
+
   .header-actions .button {
     min-height: 40px;
-    padding-inline: 13px;
-    font-size: 16px;
+    padding-inline: 10px;
+    font-size: 14px;
+    white-space: nowrap;
   }
 
   .header-nav {
     position: absolute;
-    top: 68px;
+    top: 70px;
     right: 0;
     left: 0;
     display: none;
@@ -1112,7 +1163,7 @@ button {
   }
 
   .hero {
-    padding: 56px 0 44px;
+    padding: 52px 0 44px;
   }
 
   .hero-grid {
@@ -1127,8 +1178,8 @@ button {
   .hero h1 {
     max-width: 550px;
     margin: 18px 0 14px;
-    font-size: clamp(43px, 10vw, 60px);
-    letter-spacing: -2.8px;
+    font-size: clamp(42px, 9.5vw, 58px);
+    letter-spacing: -2.6px;
   }
 
   .hero-description {
@@ -1144,8 +1195,8 @@ button {
   .workspace-card {
     top: 40px;
     left: 50%;
-    width: min(100% - 42px, 415px);
-    transform: translateX(-50%) rotate(-2deg);
+    width: min(100% - 42px, 440px);
+    transform: translateX(-50%) rotate(-1deg);
   }
 
   .visual-orbit {
@@ -1288,13 +1339,23 @@ button {
   }
 }
 
-@media (max-width: 390px) {
+@media (max-width: 400px) {
   .container {
     width: min(100% - 28px, 560px);
   }
 
+  .header-actions {
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 6px;
+    font-size: 14px;
+  }
+
   .header-actions .button {
-    padding-inline: 10px;
+    padding-inline: 6px;
+    font-size: 13px;
   }
 
   .hero-actions .button {
@@ -1309,7 +1370,7 @@ button {
   }
 
   .hero-visual {
-    min-height: 345px;
+    min-height: 390px;
   }
 
   .workspace-card {
@@ -1322,7 +1383,13 @@ button {
   }
 
   .floating-note span {
-    font-size: 16px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .header-actions .button {
+    display: none;
   }
 }
 

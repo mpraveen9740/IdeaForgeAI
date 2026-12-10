@@ -193,6 +193,7 @@ async function requestBlueprint(
   const endpoint = new URL(
     `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`,
   )
+  let attemptPrompt = prompt
 
   for (let attempt = 0; attempt <= maxGeminiRetries; attempt += 1) {
     let upstream: Response
@@ -205,7 +206,7 @@ async function requestBlueprint(
         },
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: systemInstruction }] },
-          contents: [{ role: 'user', parts: [{ text: prompt }] }],
+          contents: [{ role: 'user', parts: [{ text: attemptPrompt }] }],
           generationConfig: {
             responseMimeType: 'application/json',
             responseSchema: responseSchema(),
@@ -259,13 +260,26 @@ async function requestBlueprint(
     }
     const parsedBlueprint = developmentBlueprintSchema.safeParse(result)
     if (!parsedBlueprint.success) {
+      const validationIssues = parsedBlueprint.error.issues.slice(0, 30).map((issue) => ({
+        path: issue.path.join('.'),
+        code: issue.code,
+        message: issue.message,
+      }))
+      const willRetry = attempt < maxGeminiRetries
       console.error('Gemini blueprint response failed schema validation', {
         attempt: attempt + 1,
-        issues: parsedBlueprint.error.issues.map((issue) => ({
-          path: issue.path.join('.'),
-          code: issue.code,
-        })),
+        willRetry,
+        issues: validationIssues,
       })
+      if (willRetry) {
+        attemptPrompt = [
+          prompt,
+          'Your previous blueprint failed schema validation. Regenerate the complete blueprint and correct these specific issues. Return only valid JSON.',
+          JSON.stringify(validationIssues),
+        ].join('\n\n')
+        await wait(retryDelay(attempt + 1))
+        continue
+      }
       throw new HttpError(502, 'Gemini returned an incomplete blueprint. Please retry.')
     }
     return parsedBlueprint.data

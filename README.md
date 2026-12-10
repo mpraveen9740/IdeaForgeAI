@@ -105,6 +105,16 @@ npx supabase functions deploy generate-development-blueprint
 
 When frontend environment variables change, restart the Vite development server.
 
+## Deploy the frontend to Vercel
+
+1. Push the project to GitHub, then import the repository from the Vercel dashboard.
+2. Use the Vite defaults: `npm run build` for the build command and `dist` for the output directory.
+3. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in the Vercel project’s environment variables for Production and Preview. Use the same values as your local `.env.local`; do not add server-side API secrets here.
+4. Deploy the project. The Vercel rewrite in `vercel.json` sends app routes to the Vite entry point so React Router routes work on refresh.
+5. Add the deployed Vercel URL to Supabase Auth’s site URL and allowed redirect URLs.
+
+Vercel hosts the frontend. Supabase migrations, Edge Functions, and their secrets remain configured in Supabase.
+
 ## Typical workflow
 
 1. Complete Project Discovery and generate project ideas.

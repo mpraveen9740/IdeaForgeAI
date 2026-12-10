@@ -6,8 +6,6 @@ import {
   BriefcaseBusiness,
   Building2,
   Check,
-  Clock3,
-  Coins,
   Compass,
   Cpu,
   GraduationCap,
@@ -74,25 +72,25 @@ const features: IconItem[] = [
     icon: Compass,
     title: 'Ideas shaped around you',
     description:
-      'Start with your interests and strengths instead of a generic list.',
-  },
-  {
-    icon: SlidersHorizontal,
-    title: 'Real-world constraints',
-    description:
-      'Keep scope grounded in your budget, team size and available time.',
-  },
-  {
-    icon: Coins,
-    title: 'Clear trade-offs',
-    description:
-      'Evaluate project directions with practical considerations in mind.',
+      'Explore project directions based on your interests, skills and experience.',
   },
   {
     icon: BookOpenCheck,
-    title: 'A stronger starting point',
+    title: 'Research with context',
     description:
-      'Turn an open-ended search into a focused path for your next build.',
+      'Review public-source research to better understand the space around an idea.',
+  },
+  {
+    icon: SlidersHorizontal,
+    title: 'A focused proposal',
+    description:
+      'Shape a promising idea around your resources, team and timeline.',
+  },
+  {
+    icon: Blocks,
+    title: 'A plan you can follow',
+    description:
+      'Turn your proposal into a practical blueprint with clear next steps.',
   },
 ]
 
@@ -106,11 +104,11 @@ function IconTile({ icon: Icon }: { icon: LucideIcon }) {
 
 function ProfilePreview() {
   return (
-    <div aria-label="Illustration of a project profile form" className="hero-visual">
+    <div aria-label="Illustrative preview of an IdeaForge project match" className="hero-visual">
       <div aria-hidden="true" className="visual-orbit" />
       <div className="floating-note note-top">
         <WandSparkles aria-hidden="true" />
-        <span>Built around your goals</span>
+        <span>Matched to your goals</span>
       </div>
       <div className="workspace-card">
         <div className="workspace-top">
@@ -118,56 +116,39 @@ function ProfilePreview() {
             <span className="workspace-mini-mark">
               <Lightbulb aria-hidden="true" />
             </span>
-            <span>IdeaForge workspace</span>
+            <span>IdeaForge · Project match</span>
           </div>
-          <span aria-hidden="true" className="workspace-dots">
-            <span />
-            <span />
-            <span />
+          <span className="workspace-status">
+            <span aria-hidden="true" />
+            Example
           </span>
         </div>
         <div className="workspace-intro">
-          <span className="workspace-label">Your project profile</span>
-          <h2>Start with what inspires you.</h2>
+          <span className="workspace-label">A project worth exploring</span>
+          <h2>Campus energy, made visible.</h2>
+          <p className="workspace-description">
+            Help campus teams understand where energy is used and where small
+            changes can make a difference.
+          </p>
         </div>
-        <div className="profile-fields">
-          <div className="profile-field">
-            <span className="field-title">
-              <BrainCircuit aria-hidden="true" />
-              Skills & interests
-            </span>
-            <span className="field-content">
-              <span className="field-chip">Your strengths</span>
-              <span className="field-chip">Your curiosity</span>
-            </span>
-          </div>
-          <div className="profile-field">
-            <span className="field-title">
-              <Clock3 aria-hidden="true" />
-              Time available
-            </span>
-            <span aria-hidden="true" className="field-placeholder" />
-            <span aria-hidden="true" className="field-placeholder short" />
-          </div>
-          <div className="profile-field">
-            <span className="field-title">
-              <UsersRound aria-hidden="true" />
-              Team size
-            </span>
-            <span aria-hidden="true" className="field-placeholder" />
-          </div>
-          <div className="profile-field">
-            <span className="field-title">
-              <Coins aria-hidden="true" />
-              Budget
-            </span>
-            <span aria-hidden="true" className="field-placeholder short" />
-          </div>
+        <div className="workspace-tags" aria-label="Example project categories">
+          <span>Education</span>
+          <span>Sustainability</span>
+          <span>Web app</span>
+        </div>
+        <div className="workspace-fit">
+          <span className="workspace-fit-icon">
+            <Check aria-hidden="true" />
+          </span>
+          <span>
+            <strong>Scoped to your reality</strong>
+            <small>Skills, team size and timeline shape the plan.</small>
+          </span>
         </div>
         <div className="workspace-bottom">
           <div className="workspace-bottom-copy">
-            <strong>Your next idea begins with you</strong>
-            <span>Shape a search around what you can build.</span>
+            <strong>From idea to first build</strong>
+            <span>Your next steps, all in one place.</span>
           </div>
           <span className="workspace-action">
             <ArrowRight aria-hidden="true" />
@@ -192,19 +173,19 @@ function LandingPage() {
             <div className="hero-copy">
               <span className="eyebrow">
                 <span aria-hidden="true" className="eyebrow-dot" />
-                Make room for what’s next
+                A clearer path from idea to first build
               </span>
               <h1>
-                Your Next Big Idea <span className="gradient-text">Starts Here.</span>
+                From idea to <span className="gradient-text">first build.</span>
               </h1>
               <p className="hero-description">
-                Discover innovative project ideas tailored to your skills,
-                interests and ambitions. Turn real-world problems into
-                meaningful solutions with AI.
+                Turn your interests, skills and constraints into a focused
+                project idea, then move forward with research and a practical
+                build plan.
               </p>
               <div className="hero-actions">
                 <ButtonLink href="/signup" withArrow>
-                  Get Started
+                  Start discovering
                 </ButtonLink>
                 <ButtonLink
                   href="#how-it-works"
@@ -216,7 +197,7 @@ function LandingPage() {
               </div>
               <p className="hero-note">
                 <Check aria-hidden="true" />
-                No blank-page guessing. Start with your own goals.
+                Built around your interests, time and team.
               </p>
             </div>
             <ProfilePreview />
