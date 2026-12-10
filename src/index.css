@@ -161,7 +161,7 @@ button {
   border: 1px solid transparent;
   border-radius: 12px;
   cursor: pointer;
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 650;
   transition:
     transform 180ms ease,
@@ -273,9 +273,9 @@ button {
 .hero h1 {
   margin: 22px 0 20px;
   color: #24213a;
-  font-size: clamp(46px, 5.1vw, 68px);
+  font-size: clamp(48px, 5.4vw, 72px);
   font-weight: 720;
-  letter-spacing: -4px;
+  letter-spacing: -4.2px;
   line-height: 1.04;
 }
 
@@ -289,7 +289,7 @@ button {
 .hero-description {
   max-width: 490px;
   color: #716f83;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -624,7 +624,7 @@ button {
 .section-heading h2 {
   margin: 13px 0 12px;
   color: var(--ink);
-  font-size: clamp(30px, 4vw, 42px);
+  font-size: clamp(32px, 4vw, 44px);
   font-weight: 700;
   letter-spacing: -1.9px;
   line-height: 1.18;
@@ -632,7 +632,7 @@ button {
 
 .section-heading p {
   color: var(--muted);
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.8;
 }
 
@@ -692,7 +692,7 @@ button {
 .feature-card h3 {
   margin: 21px 0 8px;
   color: #302d43;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 680;
   letter-spacing: -0.4px;
 }
@@ -701,7 +701,7 @@ button {
 .feature-card p {
   max-width: 300px;
   color: #7d7a8d;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.75;
 }
 
@@ -1127,12 +1127,12 @@ button {
   .hero h1 {
     max-width: 550px;
     margin: 18px 0 14px;
-    font-size: clamp(43px, 10vw, 60px);
+    font-size: clamp(46px, 10vw, 62px);
     letter-spacing: -2.8px;
   }
 
   .hero-description {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .hero-visual {
@@ -1191,7 +1191,7 @@ button {
   }
 
   .section-heading h2 {
-    font-size: 33px;
+    font-size: 34px;
   }
 
   .steps-grid {
@@ -1245,11 +1245,11 @@ button {
 
   .feature-card h3 {
     margin-top: 14px;
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .feature-card p {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .why-section {
