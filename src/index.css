@@ -33,6 +33,7 @@ html {
 body {
   min-width: 320px;
   margin: 0;
+  font-size: 17px;
 }
 
 body,
@@ -95,7 +96,7 @@ button {
   align-items: center;
   gap: 10px;
   color: var(--ink);
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 750;
   letter-spacing: -0.7px;
 }
@@ -125,7 +126,7 @@ button {
   align-items: center;
   gap: 30px;
   color: #68667a;
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 550;
 }
 
@@ -147,7 +148,7 @@ button {
 
 .header-login-link {
   color: #555268;
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   transition: color 160ms ease;
 }
@@ -166,7 +167,7 @@ button {
   border: 1px solid transparent;
   border-radius: 12px;
   cursor: pointer;
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 650;
   transition:
     transform 180ms ease,
@@ -278,7 +279,7 @@ button {
 .hero h1 {
   margin: 20px 0 18px;
   color: #24213a;
-  font-size: clamp(48px, 5vw, 66px);
+  font-size: clamp(50px, 5.2vw, 68px);
   font-weight: 720;
   letter-spacing: -3.4px;
   line-height: 1.06;
@@ -294,7 +295,7 @@ button {
 .hero-description {
   max-width: 490px;
   color: #716f83;
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.75;
 }
 
@@ -311,7 +312,7 @@ button {
   gap: 8px;
   margin-top: 20px;
   color: #89869a;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .hero-note svg {
@@ -661,7 +662,7 @@ button {
 .section-heading h2 {
   margin: 13px 0 12px;
   color: var(--ink);
-  font-size: clamp(30px, 4vw, 42px);
+  font-size: clamp(32px, 4.2vw, 44px);
   font-weight: 700;
   letter-spacing: -1.9px;
   line-height: 1.18;
@@ -669,7 +670,7 @@ button {
 
 .section-heading p {
   color: var(--muted);
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.8;
 }
 
@@ -729,7 +730,7 @@ button {
 .feature-card h3 {
   margin: 21px 0 8px;
   color: #302d43;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 680;
   letter-spacing: -0.4px;
 }
@@ -813,7 +814,7 @@ button {
 
 .feature-card h3 {
   margin-top: 18px;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .feature-card p {
@@ -868,7 +869,7 @@ button {
   max-width: 450px;
   margin: 14px 0;
   color: #fff;
-  font-size: clamp(30px, 3.8vw, 42px);
+  font-size: clamp(34px, 4.2vw, 46px);
   font-weight: 680;
   letter-spacing: -1.8px;
   line-height: 1.15;
@@ -877,7 +878,7 @@ button {
 .why-copy p {
   max-width: 430px;
   color: #d0c9e6;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.8;
 }
 
@@ -1183,7 +1184,7 @@ button {
   }
 
   .hero-description {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .hero-visual {
@@ -1296,7 +1297,7 @@ button {
 
   .feature-card h3 {
     margin-top: 14px;
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .feature-card p {
