@@ -278,7 +278,7 @@ button {
 .hero h1 {
   margin: 20px 0 18px;
   color: #24213a;
-  font-size: clamp(48px, 5vw, 66px);
+  font-size: clamp(50px, 5.2vw, 70px);
   font-weight: 720;
   letter-spacing: -3.4px;
   line-height: 1.06;
@@ -294,7 +294,7 @@ button {
 .hero-description {
   max-width: 490px;
   color: #716f83;
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.75;
 }
 
@@ -311,7 +311,7 @@ button {
   gap: 8px;
   margin-top: 20px;
   color: #89869a;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .hero-note svg {
@@ -382,7 +382,7 @@ button {
   align-items: center;
   gap: 9px;
   color: #3a374d;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -448,7 +448,7 @@ button {
 .workspace-intro h2 {
   margin: 8px 0 9px;
   color: #302d43;
-  font-size: 23px;
+  font-size: 24px;
   font-weight: 680;
   letter-spacing: -0.9px;
   line-height: 1.2;
@@ -458,7 +458,7 @@ button {
   max-width: 360px;
   margin: 0;
   color: #77738a;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.65;
 }
 
@@ -618,7 +618,7 @@ button {
 .trusted-label {
   max-width: 180px;
   color: #89869a;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.6;
 }
 
@@ -634,7 +634,7 @@ button {
   align-items: center;
   gap: 8px;
   color: #615e73;
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 600;
 }
 
@@ -661,7 +661,7 @@ button {
 .section-heading h2 {
   margin: 13px 0 12px;
   color: var(--ink);
-  font-size: clamp(30px, 4vw, 42px);
+  font-size: clamp(32px, 4.2vw, 44px);
   font-weight: 700;
   letter-spacing: -1.9px;
   line-height: 1.18;
@@ -669,7 +669,7 @@ button {
 
 .section-heading p {
   color: var(--muted);
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.8;
 }
 
@@ -729,7 +729,7 @@ button {
 .feature-card h3 {
   margin: 21px 0 8px;
   color: #302d43;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 680;
   letter-spacing: -0.4px;
 }
@@ -738,7 +738,7 @@ button {
 .feature-card p {
   max-width: 300px;
   color: #7d7a8d;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.75;
 }
 
@@ -788,7 +788,7 @@ button {
 
 .domain-card span {
   color: #4e4a62;
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 650;
   line-height: 1.4;
 }
@@ -813,11 +813,11 @@ button {
 
 .feature-card h3 {
   margin-top: 18px;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .feature-card p {
-  font-size: 16px;
+  font-size: 17px;
 }
 
 .why-section {
@@ -868,7 +868,7 @@ button {
   max-width: 450px;
   margin: 14px 0;
   color: #fff;
-  font-size: clamp(30px, 3.8vw, 42px);
+  font-size: clamp(32px, 4vw, 44px);
   font-weight: 680;
   letter-spacing: -1.8px;
   line-height: 1.15;
@@ -877,7 +877,7 @@ button {
 .why-copy p {
   max-width: 430px;
   color: #d0c9e6;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.8;
 }
 
@@ -909,12 +909,12 @@ button {
   display: block;
   margin-bottom: 4px;
   color: #fff;
-  font-size: 16px;
+  font-size: 17px;
 }
 
 .why-point span {
   color: #d2cce6;
-  font-size: 16px;
+  font-size: 15px;
   line-height: 1.6;
 }
 
@@ -962,14 +962,14 @@ button {
 .cta-copy h2 {
   margin: 10px 0 8px;
   color: #292541;
-  font-size: clamp(25px, 3vw, 34px);
+  font-size: clamp(27px, 3.2vw, 36px);
   font-weight: 700;
   letter-spacing: -1.4px;
 }
 
 .cta-copy p {
   color: #77738b;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.7;
 }
 
@@ -1178,12 +1178,12 @@ button {
   .hero h1 {
     max-width: 550px;
     margin: 18px 0 14px;
-    font-size: clamp(42px, 9.5vw, 58px);
+    font-size: clamp(44px, 10vw, 60px);
     letter-spacing: -2.6px;
   }
 
   .hero-description {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .hero-visual {
@@ -1242,7 +1242,7 @@ button {
   }
 
   .section-heading h2 {
-    font-size: 33px;
+    font-size: 35px;
   }
 
   .steps-grid {
@@ -1277,7 +1277,7 @@ button {
   }
 
   .domain-card span {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .features-grid {
@@ -1296,11 +1296,11 @@ button {
 
   .feature-card h3 {
     margin-top: 14px;
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .feature-card p {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .why-section {
@@ -1314,7 +1314,7 @@ button {
   }
 
   .why-copy h2 {
-    font-size: 34px;
+    font-size: 36px;
   }
 
   .cta-section {
