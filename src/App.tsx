@@ -13,11 +13,13 @@ import DevelopmentBlueprint from './pages/DevelopmentBlueprint'
 import SavedIdeas from './pages/SavedIdeas'
 import Signup from './pages/Signup'
 import { GuestRoute, ProtectedRoute } from './components/ProtectedRoute'
+import ThemeToggle from './components/ThemeToggle'
 import './styles/discovery.css'
 
 function App() {
   return (
     <BrowserRouter>
+      <ThemeToggle />
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route

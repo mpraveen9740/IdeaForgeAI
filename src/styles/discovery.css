@@ -4125,6 +4125,111 @@
   margin: 0;
 }
 
+:root[data-theme="dark"] .discovery-page,
+:root[data-theme="dark"] .auth-page,
+:root[data-theme="dark"] .dashboard-page {
+  color: #eceaf6;
+  background:
+    radial-gradient(ellipse at 87% 4%, rgb(89 70 150 / 24%), transparent 29%),
+    #171522;
+}
+
+:root[data-theme="dark"] .discovery-header,
+:root[data-theme="dark"] .auth-header {
+  border-bottom-color: #343044;
+  background: rgb(23 21 34 / 88%);
+}
+
+:root[data-theme="dark"] .discovery-card,
+:root[data-theme="dark"] .choice-card,
+:root[data-theme="dark"] .project-type-card,
+:root[data-theme="dark"] .auth-card,
+:root[data-theme="dark"] .dashboard-stat,
+:root[data-theme="dark"] .dashboard-request-list li,
+:root[data-theme="dark"] .project-request-card,
+:root[data-theme="dark"] .saved-idea-card,
+:root[data-theme="dark"] .recommendation-card,
+:root[data-theme="dark"] .idea-detail-section,
+:root[data-theme="dark"] .originality-section,
+:root[data-theme="dark"] .originality-match-card,
+:root[data-theme="dark"] .originality-opportunity-card,
+:root[data-theme="dark"] .originality-source-card,
+:root[data-theme="dark"] .improvement-section,
+:root[data-theme="dark"] .improvement-card,
+:root[data-theme="dark"] .improvement-summary-card,
+:root[data-theme="dark"] .blueprint-content > section {
+  border-color: #343044;
+  background: #1d1a2a;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 18%);
+}
+
+:root[data-theme="dark"] .discovery-intro h1,
+:root[data-theme="dark"] .auth-card h1,
+:root[data-theme="dark"] .dashboard-content h1,
+:root[data-theme="dark"] .discovery-card-heading h2,
+:root[data-theme="dark"] .choice-card h3,
+:root[data-theme="dark"] .project-type-card h3,
+:root[data-theme="dark"] .dashboard-stat strong,
+:root[data-theme="dark"] .dashboard-section-heading h2,
+:root[data-theme="dark"] .dashboard-request-list strong,
+:root[data-theme="dark"] .project-request-card h2,
+:root[data-theme="dark"] .project-request-card h3,
+:root[data-theme="dark"] .saved-idea-card h2,
+:root[data-theme="dark"] .recommendation-card h2,
+:root[data-theme="dark"] .idea-detail-section h2,
+:root[data-theme="dark"] .originality-section h2,
+:root[data-theme="dark"] .originality-opportunity-card h3,
+:root[data-theme="dark"] .originality-source-card h3,
+:root[data-theme="dark"] .improvement-section-heading h2,
+:root[data-theme="dark"] .improvement-card h3,
+:root[data-theme="dark"] .mvp-feature-item h3 {
+  color: #f1eff8;
+}
+
+:root[data-theme="dark"] .discovery-intro p,
+:root[data-theme="dark"] .auth-description,
+:root[data-theme="dark"] .dashboard-content > p,
+:root[data-theme="dark"] .discovery-card-heading p,
+:root[data-theme="dark"] .choice-card p,
+:root[data-theme="dark"] .project-type-card p,
+:root[data-theme="dark"] .discovery-label,
+:root[data-theme="dark"] .dashboard-request-list span,
+:root[data-theme="dark"] .dashboard-request-list time,
+:root[data-theme="dark"] .saved-idea-card time,
+:root[data-theme="dark"] .project-request-card dd,
+:root[data-theme="dark"] .saved-idea-card > p,
+:root[data-theme="dark"] .recommendation-card p,
+:root[data-theme="dark"] .idea-detail-section p,
+:root[data-theme="dark"] .idea-detail-list,
+:root[data-theme="dark"] .originality-opportunity-card p,
+:root[data-theme="dark"] .originality-source-card p,
+:root[data-theme="dark"] .improvement-card > p,
+:root[data-theme="dark"] .improvement-summary-card > p,
+:root[data-theme="dark"] .mvp-feature-item p {
+  color: #aaa7ba;
+}
+
+:root[data-theme="dark"] .discovery-label input,
+:root[data-theme="dark"] .discovery-label textarea,
+:root[data-theme="dark"] .discovery-label select,
+:root[data-theme="dark"] .tag-list,
+:root[data-theme="dark"] .tag-list input,
+:root[data-theme="dark"] .auth-form .discovery-label input,
+:root[data-theme="dark"] .discovery-card-footer,
+:root[data-theme="dark"] .review-section,
+:root[data-theme="dark"] .dashboard-request-list li,
+:root[data-theme="dark"] .project-request-card > dl,
+:root[data-theme="dark"] .project-request-card > header,
+:root[data-theme="dark"] .project-request-card > section,
+:root[data-theme="dark"] .recommendation-card-topline,
+:root[data-theme="dark"] .idea-detail-section,
+:root[data-theme="dark"] .originality-section,
+:root[data-theme="dark"] .improvement-section {
+  border-color: #343044;
+  background: #1d1a2a;
+  color: #eceaf6;
+}
+
 .blueprint-inline-error,
 .blueprint-retry-note {
   margin: 0 0 12px;
